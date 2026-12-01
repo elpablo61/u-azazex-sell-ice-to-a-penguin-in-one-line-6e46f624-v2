@@ -10,7 +10,7 @@ One line that sells ice to a penguin, for the make.fun bounty
 
 ## Entry
 
-> By 6 p.m. your feet are on fire from forty miles of waddling, Brenda next door is already soaking hers in my hand-cut glacier cubes, and I've only got two bags left.
+> By 6 p.m. your feet are on fire from forty miles of waddling, Brenda from igloo 12 is already soaking hers in my hand-cut glacier cubes, and I've only got two bags left.
 
 ## Run
 
